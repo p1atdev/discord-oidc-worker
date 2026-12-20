@@ -1,3 +1,4 @@
 node_modules/
 config.json
 .wrangler/
+worker-configuration.d.ts
